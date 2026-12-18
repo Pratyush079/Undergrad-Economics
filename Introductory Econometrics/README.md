@@ -1,1 +1,1 @@
-
+Data, R Code and Final Paper for the 5th semester Introductory Econometrics group project replicating the paper "_INSTITUTIONS AND ECONOMIC PERFORMANCE: INSTITUTIONAL MEASURES — CROSS-COUNTRY TESTS USING ALTERNATIVE INSTITUTIONAL MEASURES_” by Stephen Knack and Philip Keefer
